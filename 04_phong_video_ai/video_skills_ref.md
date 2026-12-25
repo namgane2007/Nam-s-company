@@ -8,6 +8,7 @@
 - **`rea-video`** (`JuneYaooo/rea-video`): Bóc tách từng shot video mẫu sang chuẩn `VIDEO.md` để tái tạo.
 - **`anthropic-skills/webapp-testing`** (`anthropics/skills`): Kiểm thử tự động scene web/Remotion/Three.js trước khi xuất bản.
 - Kết hợp cùng: `GPT-code-video-skills`, `remotion-skills`, `youtube-skills`.
+- **Kho video mẫu gốc đã kết nối:** `C:\Project\references` → xem `04_phong_video_ai/references_index.md` & `references_config.json`.
 
 ## 2 Mảng kênh & Chuẩn sản xuất
 1. **Kênh Giải Trí:** Hoạt hình 3D phong cách Roblox / 2D-in-3D (*storytime*, *plot twist*, hài hước, cắt cảnh 2–4s).
