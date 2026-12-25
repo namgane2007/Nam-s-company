@@ -21,12 +21,42 @@
       "note": "Điều phối chung bộ phận phân tích thị trường ngoại hối, duyệt tín hiệu trước khi thực thi."
     },
     {
+      "id": "trade_ops_mgr",
+      "name": "Minh Đức",
+      "role": "Trade Ops Mgr",
+      "department": "3. Khối Ngoại Hối & Exness",
+      "level": "L3",
+      "reports_to": "forex_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "trading-skills (duyệt execution & risk guardrail)",
+        "Excel (kiểm soát PnL & drawdown)"
+      ],
+      "note": "Quản lý thực thi Buy/Sell, kiểm soát rủi ro và kết nối tài khoản Exness."
+    },
+    {
+      "id": "market_intel_mgr",
+      "name": "Phương Thảo",
+      "role": "Analysis Mgr",
+      "department": "3. Khối Ngoại Hối & Exness",
+      "level": "L3",
+      "reports_to": "forex_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "trading-skills (tổng hợp tín hiệu đa khung)",
+        "Excel (bảng tổng hợp chỉ báo & tin)"
+      ],
+      "note": "Quản lý phân tích kỹ thuật (exness_tech) và tin vĩ mô (exness_news); nhận cảnh báo từ phòng 05."
+    },
+    {
       "id": "buy_controller",
       "name": "Quang Huy",
       "role": "Buy Ctrl",
       "department": "3. Khối Ngoại Hối & Exness",
       "level": "L3",
-      "reports_to": "forex_lead",
+      "reports_to": "trade_ops_mgr",
       "model": "gemini-helium",
       "thinking_level": "medium",
       "skills": [
@@ -41,7 +71,7 @@
       "role": "Sell Ctrl",
       "department": "3. Khối Ngoại Hối & Exness",
       "level": "L3",
-      "reports_to": "forex_lead",
+      "reports_to": "trade_ops_mgr",
       "model": "gemini-helium",
       "thinking_level": "medium",
       "skills": [
@@ -56,7 +86,7 @@
       "role": "Risk Guard",
       "department": "3. Khối Ngoại Hối & Exness",
       "level": "L3",
-      "reports_to": "forex_lead",
+      "reports_to": "trade_ops_mgr",
       "model": "gemini-helium",
       "thinking_level": "high",
       "skills": [
@@ -73,7 +103,7 @@
       "role": "Chart Tools",
       "department": "3. Khối Ngoại Hối & Exness",
       "level": "L2",
-      "reports_to": "forex_lead",
+      "reports_to": "market_intel_mgr",
       "model": "gemini-4-hydrogen",
       "thinking_level": "medium",
       "skills": [
@@ -89,7 +119,7 @@
       "role": "Macro News",
       "department": "3. Khối Ngoại Hối & Exness",
       "level": "L2",
-      "reports_to": "forex_lead",
+      "reports_to": "market_intel_mgr",
       "model": "gemini-4-hydrogen",
       "thinking_level": "low",
       "skills": [
@@ -105,7 +135,7 @@
       "role": "Account Slot",
       "department": "3. Khối Ngoại Hối & Exness",
       "level": "L1",
-      "reports_to": "forex_lead",
+      "reports_to": "trade_ops_mgr",
       "model": "gemini-4-hydrogen",
       "thinking_level": "low",
       "status": "pending_user_config",

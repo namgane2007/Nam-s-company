@@ -9,10 +9,10 @@ Mỗi nhánh chuyên ngành chỉ nạp văn phòng Chủ tịch + đúng phòng
 | :--- | :--- | :--- |
 | `00_van_phong_chu_tich/` | *(có trên mọi nhánh)* | Nam (`OWNER`), Babi (`Thư ký L5`), Minh Anh (`CEO L5`), điều lệ (`em`/`sếp`), `memory.md` |
 | `01_phong_saas_ky_thuat/` | `saas-ky-thuat` | SaaS & Kỹ thuật (3 nhân sự + 6 skill dev/security) |
-| `02_phong_nghien_cuu_khoa_hoc/` | `nghien-cuu-khoa-hoc` | Nghiên cứu khoa học, tiểu luận, trích dẫn, slide (6 nhân sự + `humanizer`, `scientific-agent-skills`) |
-| `03_phong_ngoai_hoi_exness/` | `ngoai-hoi-exness` | Ngoại hối, Buy/Sell, rủi ro, công cụ Exness (7 nhân sự + `trading-skills`) |
-| `04_phong_video_ai/` | `video-ai` | Video AI YouTube & TikTok (6 nhân sự + `GPT-code-video-skills`, `remotion-skills`, `youtube-skills`) |
-| `05_phong_tinh_bao_toan_cau/` | `tinh-bao-toan-cau` | Tình báo toàn cầu: chính trị, tiền tệ, mạng xã hội & kiểm chứng tin (6 nhân sự + `osint-skills`, `investigate-and-fact-check`) |
+| `02_phong_nghien_cuu_khoa_hoc/` | `nghien-cuu-khoa-hoc` | Nghiên cứu khoa học, tiểu luận, trích dẫn, slide (8 nhân sự, 2 Manager + `humanizer`, `scientific-agent-skills`) |
+| `03_phong_ngoai_hoi_exness/` | `ngoai-hoi-exness` | Ngoại hối, Buy/Sell, rủi ro, công cụ Exness (9 nhân sự, 2 Manager + `trading-skills`) |
+| `04_phong_video_ai/` | `video-ai` | Video AI YouTube & TikTok (8 nhân sự, 2 Manager + `GPT-code-video-skills`, `remotion-skills`, `youtube-skills`) |
+| `05_phong_tinh_bao_toan_cau/` | `tinh-bao-toan-cau` | Tình báo toàn cầu: chính trị, tiền tệ, mạng xã hội & kiểm chứng tin (8 nhân sự, 2 Manager + `osint-skills`, `investigate-and-fact-check`) |
 
 ## Cách làm việc đúng chuyên ngành & phối hợp giữa các nhánh
 

@@ -21,12 +21,43 @@
       "note": "Định hướng đề tài, câu hỏi nghiên cứu (RQ), đề cương bài báo/tiểu luận và duyệt chất lượng học thuật cuối."
     },
     {
+      "id": "research_mgr",
+      "name": "Khánh Vy",
+      "role": "Research Mgr",
+      "department": "2. Khối Nghiên Cứu Khoa Học",
+      "level": "L3",
+      "reports_to": "academic_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "scientific-agent-skills (duyệt search & data)",
+        "Excel (theo dõi tiến độ tài liệu)"
+      ],
+      "note": "Quản lý nhóm thu thập tài liệu (lit_reviewer) và phương pháp/dữ liệu (methodology_analyst)."
+    },
+    {
+      "id": "publication_mgr",
+      "name": "Tuấn Anh",
+      "role": "Publish Mgr",
+      "department": "2. Khối Nghiên Cứu Khoa Học",
+      "level": "L3",
+      "reports_to": "academic_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "humanizer (duyệt giọng văn tự nhiên)",
+        "Word (duyệt định dạng IMRaD)",
+        "PPT (duyệt slide)"
+      ],
+      "note": "Quản lý nhóm viết bài (academic_writer), kiểm tra trích dẫn (citation_auditor) và dàn trang/slide (slide_formatter)."
+    },
+    {
       "id": "lit_reviewer",
       "name": "Lan Anh",
       "role": "Lit Review",
       "department": "2. Khối Nghiên Cứu Khoa Học",
       "level": "L3",
-      "reports_to": "academic_lead",
+      "reports_to": "research_mgr",
       "model": "gemini-helium",
       "thinking_level": "high",
       "skills": [
@@ -43,7 +74,7 @@
       "role": "Method & Data",
       "department": "2. Khối Nghiên Cứu Khoa Học",
       "level": "L3",
-      "reports_to": "academic_lead",
+      "reports_to": "research_mgr",
       "model": "gemini-helium",
       "thinking_level": "high",
       "skills": [
@@ -59,7 +90,7 @@
       "role": "Essay Writer",
       "department": "2. Khối Nghiên Cứu Khoa Học",
       "level": "L3",
-      "reports_to": "academic_lead",
+      "reports_to": "publication_mgr",
       "model": "gemini-helium",
       "thinking_level": "medium",
       "skills": [
@@ -74,7 +105,7 @@
       "role": "Citation Check",
       "department": "2. Khối Nghiên Cứu Khoa Học",
       "level": "L2",
-      "reports_to": "academic_lead",
+      "reports_to": "publication_mgr",
       "model": "gemini-4-hydrogen",
       "thinking_level": "medium",
       "skills": [
@@ -90,7 +121,7 @@
       "role": "Format & Slide",
       "department": "2. Khối Nghiên Cứu Khoa Học",
       "level": "L2",
-      "reports_to": "academic_lead",
+      "reports_to": "publication_mgr",
       "model": "gemini-4-hydrogen",
       "thinking_level": "low",
       "skills": [

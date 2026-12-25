@@ -22,12 +22,42 @@
       "note": "Điều phối sản xuất video kiếm tiền YouTube & TikTok theo 3 chế độ trong SKILL.md (chọn skill, reverse-engineer video mẫu, đạo diễn animation bằng code)."
     },
     {
+      "id": "production_mgr",
+      "name": "Hải Đăng",
+      "role": "Prod Mgr",
+      "department": "4. Khối Văn Phòng Video AI",
+      "level": "L3",
+      "reports_to": "video_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "remotion-skills (duyệt pipeline code video)",
+        "GPT-code-video-skills (duyệt VIDEO.md)"
+      ],
+      "note": "Quản lý khâu ý tưởng & sản xuất: video_scout, video_reverse, video_director."
+    },
+    {
+      "id": "distribution_mgr",
+      "name": "Thu Trang",
+      "role": "Growth Mgr",
+      "department": "4. Khối Văn Phòng Video AI",
+      "level": "L3",
+      "reports_to": "video_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "youtube-skills (duyệt CTR, hook & lịch đăng)",
+        "Excel (theo dõi RPM & doanh thu)"
+      ],
+      "note": "Quản lý khâu hậu kỳ & kiếm tiền: video_editor, video_growth."
+    },
+    {
       "id": "video_scout",
       "name": "Minh Thư",
       "role": "Skill Scout",
       "department": "4. Khối Văn Phòng Video AI",
       "level": "L3",
-      "reports_to": "video_lead",
+      "reports_to": "production_mgr",
       "model": "gemini-helium",
       "thinking_level": "medium",
       "skills": [
@@ -42,7 +72,7 @@
       "role": "Video Probe",
       "department": "4. Khối Văn Phòng Video AI",
       "level": "L3",
-      "reports_to": "video_lead",
+      "reports_to": "production_mgr",
       "model": "gemini-helium",
       "thinking_level": "high",
       "skills": [
@@ -57,7 +87,7 @@
       "role": "AI Director",
       "department": "4. Khối Văn Phòng Video AI",
       "level": "L3",
-      "reports_to": "video_lead",
+      "reports_to": "production_mgr",
       "model": "gemini-helium",
       "thinking_level": "high",
       "skills": [
@@ -75,7 +105,7 @@
       "role": "Short Editor",
       "department": "4. Khối Văn Phòng Video AI",
       "level": "L2",
-      "reports_to": "video_lead",
+      "reports_to": "distribution_mgr",
       "model": "gemini-4-hydrogen",
       "thinking_level": "medium",
       "skills": [
@@ -90,7 +120,7 @@
       "role": "Monetize Ops",
       "department": "4. Khối Văn Phòng Video AI",
       "level": "L2",
-      "reports_to": "video_lead",
+      "reports_to": "distribution_mgr",
       "model": "gemini-4-hydrogen",
       "thinking_level": "low",
       "skills": [

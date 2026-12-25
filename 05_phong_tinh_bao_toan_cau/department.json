@@ -20,12 +20,42 @@
       "note": "Điều phối ưu tiên tin nóng, duyệt cuối bản tin trước khi gửi Babi → sếp và chuyển cảnh báo tiền tệ sang phòng Ngoại hối."
     },
     {
+      "id": "collection_mgr",
+      "name": "Gia Bảo",
+      "role": "Collect Mgr",
+      "department": "5. Khối Tình Báo Toàn Cầu",
+      "level": "L3",
+      "reports_to": "intel_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "osint-skills (điều phối thu thập đa nguồn)",
+        "graphify (bản đồ tin nóng)"
+      ],
+      "note": "Quản lý thu thập: địa chính trị, tiền tệ/vĩ mô và OSINT mạng xã hội."
+    },
+    {
+      "id": "verification_mgr",
+      "name": "Thanh Hà",
+      "role": "Verify Mgr",
+      "department": "5. Khối Tình Báo Toàn Cầu",
+      "level": "L3",
+      "reports_to": "intel_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "investigate-and-fact-check (duyệt hạng A/B/C/F)",
+        "Word (duyệt bản tin cuối)"
+      ],
+      "note": "Quản lý kiểm chứng & biên tập bản tin: fact_checker, intel_briefing."
+    },
+    {
       "id": "geo_analyst",
       "name": "Hoàng Quân",
       "role": "Geopolitics",
       "department": "5. Khối Tình Báo Toàn Cầu",
       "level": "L3",
-      "reports_to": "intel_lead",
+      "reports_to": "collection_mgr",
       "model": "gemini-helium",
       "thinking_level": "high",
       "skills": [
@@ -40,7 +70,7 @@
       "role": "Macro & FX News",
       "department": "5. Khối Tình Báo Toàn Cầu",
       "level": "L3",
-      "reports_to": "intel_lead",
+      "reports_to": "collection_mgr",
       "model": "gemini-helium",
       "thinking_level": "high",
       "skills": [
@@ -55,7 +85,7 @@
       "role": "Social OSINT",
       "department": "5. Khối Tình Báo Toàn Cầu",
       "level": "L3",
-      "reports_to": "intel_lead",
+      "reports_to": "collection_mgr",
       "model": "gemini-helium",
       "thinking_level": "medium",
       "skills": [
@@ -70,7 +100,7 @@
       "role": "Fact-Checker",
       "department": "5. Khối Tình Báo Toàn Cầu",
       "level": "L3",
-      "reports_to": "intel_lead",
+      "reports_to": "verification_mgr",
       "model": "gemini-helium",
       "thinking_level": "high",
       "skills": [
@@ -86,7 +116,7 @@
       "role": "Briefing Ops",
       "department": "5. Khối Tình Báo Toàn Cầu",
       "level": "L2",
-      "reports_to": "intel_lead",
+      "reports_to": "verification_mgr",
       "model": "gemini-4-hydrogen",
       "thinking_level": "low",
       "skills": [

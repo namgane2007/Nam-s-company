@@ -4,6 +4,12 @@ Ghi bản tin mới nhất lên đầu. Giữ ngắn gọn theo mẫu trong `pro
 
 ---
 
+`[2026-12-25 11:29] [MỨC: NORMAL] 00_van_phong_chu_tich -> ALL`
+- **Tóm tắt:** Bổ sung **8 Manager (`L3 · helium · high`)** cho các phòng `02`–`05` (tổng 39 vị trí), giảm tải cho các Trưởng phòng `L4`.
+- **Đính kèm:** `department.json` & `README.md` của từng phòng `02`–`05`
+- **Yêu cầu:** Nhân sự chuyên môn báo cáo qua Manager trực tiếp trước khi trình Trưởng phòng `L4`.
+- **Trạng thái:** DONE
+
 `[2026-12-25 11:10] [MỨC: NORMAL] 00_van_phong_chu_tich -> ALL`
 - **Tóm tắt:** Kích hoạt kênh giao tiếp liên phòng ban (6 đơn vị, 31 vị trí) kèm danh bạ `registry.json`.
 - **Đính kèm:** `00_van_phong_chu_tich/comms/protocol.md`, `00_van_phong_chu_tich/comms/registry.json`
