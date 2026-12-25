@@ -17,7 +17,8 @@
         "PPT (Kế hoạch kênh)",
         "Excel (Theo dõi ROI/KPI video)",
         "superpowers (writing-skills, review)",
-        "youtube-skills (chiến lược CTR & retention)"
+        "youtube-skills (chiến lược CTR & retention)",
+        "ShotDirector (đa góc máy & chuyển cảnh điện ảnh)"
       ],
       "note": "Điều phối sản xuất video AI trên YouTube, YouTube Shorts, TikTok & Facebook Reels; phối hợp trực tiếp với Phòng 06 (mkt_lead) để tối ưu doanh thu."
     },
@@ -32,7 +33,8 @@
       "thinking_level": "high",
       "skills": [
         "remotion-skills (duyệt pipeline code video)",
-        "GPT-code-video-skills (duyệt VIDEO.md)"
+        "GPT-code-video-skills (duyệt VIDEO.md)",
+        "claude-animated-shorts (2D character trong thế giới 3D: Three.js + Remotion)"
       ],
       "note": "Quản lý khâu ý tưởng & sản xuất: video_scout, video_reverse, video_director."
     },
@@ -47,7 +49,8 @@
       "thinking_level": "high",
       "skills": [
         "youtube-skills (duyệt CTR, hook & lịch đăng)",
-        "Excel (theo dõi RPM & doanh thu)"
+        "Excel (theo dõi RPM & doanh thu)",
+        "anthropic-skills/webapp-testing (kiểm thử scene web/Remotion trước xuất bản)"
       ],
       "note": "Quản lý khâu hậu kỳ & kiếm tiền: video_editor, video_growth."
     },
@@ -62,7 +65,8 @@
       "thinking_level": "medium",
       "skills": [
         "Excel (Bảng xếp hạng trend & RPM)",
-        "graphify (lọc & liên kết skill)"
+        "graphify (lọc & liên kết skill)",
+        "claude-video (/watch: tải video, tách frame, transcript học trend)"
       ],
       "note": "Săn trend YouTube/TikTok & tra cứu 662 skill an toàn (SAFE) bằng scripts/query_skills.py + resources/skills_catalog.json."
     },
@@ -77,7 +81,9 @@
       "thinking_level": "high",
       "skills": [
         "Word (Hồ sơ VIDEO.md 4 tầng)",
-        "PPT (Phân tích khung hình/shot)"
+        "PPT (Phân tích khung hình/shot)",
+        "rea-video (reverse-engineer từng shot sang VIDEO.md)",
+        "claude-video (/watch phân tích video mẫu)"
       ],
       "note": "Bóc tách video viral mẫu (cắt shot, keyframe, phản suy luận prompt, 4 tầng VIDEO.md) bằng scripts/reverse_video_probe.py."
     },
@@ -96,7 +102,10 @@
         "ui-ux-pro-max (design system)",
         "ponytail (code gọn)",
         "remotion-skills (code video React, animation, captions)",
-        "Character Bible (C01–C04+, animation, voice, scene)"
+        "Character Bible (C01–C04+, animation, voice, scene)",
+        "claude-animated-shorts (2D trong 3D world — Three.js + Remotion)",
+        "threejs-skills (scene, camera, light, material, geometry 3D)",
+        "ShotDirector (multi-shot & chuyển cảnh điện ảnh)"
       ],
       "note": "Đạo diễn kịch bản phân vai nhân vật C01–C04+ (character_bible.md), cử động animation, hoạt ảnh, bối cảnh & ngữ điệu giọng nói từng nhân vật."
     },
@@ -112,7 +121,8 @@
       "skills": [
         "ui-ux-pro-max (UX & tương phản)",
         "remotion-skills (render 16:9 & 9:16, phụ đề tự động)",
-        "Facebook Reels & YouTube Shorts (9:16, phụ đề động)"
+        "Facebook Reels & YouTube Shorts (9:16, phụ đề động)",
+        "anthropic-skills/webapp-testing (test render Remotion/Three.js)"
       ],
       "note": "Cắt dựng & xuất 4 định dạng: YouTube dài (16:9), YouTube Shorts (9:16), TikTok (9:16), Facebook Reels (9:16) kèm phụ đề động & nhạc sạch bản quyền."
     },
