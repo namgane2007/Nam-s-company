@@ -6,10 +6,10 @@ Làm tiểu luận, bài báo nghiên cứu (IMRaD), tìm tài liệu, kiểm tr
 
 | Cấp | ID | Họ tên | Vai trò | Model AI | Kỹ năng | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **L4** | `academic_lead` | Thanh Tùng | Academic Head | `gemini-4-neon` (`high`) | Word (Duyệt đề cương IMRaD), PPT (Định hướng bảo vệ đề tài), superpowers (brainstorming, writing-plans) | Định hướng đề tài, câu hỏi nghiên cứu (RQ), đề cương bài báo/tiểu luận và duyệt chất lượng học thuật cuối. |
+| **L4** | `academic_lead` | Thanh Tùng | Academic Head | `gemini-4-neon` (`high`) | Word (Duyệt đề cương IMRaD), PPT (Định hướng bảo vệ đề tài), superpowers (brainstorming, writing-plans), humanizer (duyệt giọng văn tự nhiên, bỏ dấu vết AI) | Định hướng đề tài, câu hỏi nghiên cứu (RQ), đề cương bài báo/tiểu luận và duyệt chất lượng học thuật cuối. |
 | **L3** | `lit_reviewer` | Lan Anh | Lit Review | `gemini-helium` (`high`) | Excel (Ma trận tổng quan tài liệu), Word (Tổng hợp research gap), graphify (knowledge graph PDF/tài liệu) | Tìm và tổng hợp tài liệu khoa học (arXiv, PubMed, Europe PMC, OpenAlex), xác định khoảng trống nghiên cứu (research gap). |
 | **L3** | `methodology_analyst` | Đình Phong | Method & Data | `gemini-helium` (`high`) | Excel (PivotTable, thống kê, biểu đồ), Word (Mô tả phương pháp) | Thiết kế phương pháp nghiên cứu (định tính/định lượng), xử lý bảng số liệu, thống kê và biểu đồ. |
-| **L3** | `academic_writer` | Hà My | Essay Writer | `gemini-helium` (`medium`) | Word (Styles, mục lục tự động, tiểu luận chuẩn IMRaD) | Viết bài nghiên cứu/tiểu luận đúng cấu trúc IMRaD, văn phong học thuật mạch lạc và diễn giải đúng dữ liệu. |
+| **L3** | `academic_writer` | Hà My | Essay Writer | `gemini-helium` (`medium`) | Word (Styles, mục lục tự động, tiểu luận chuẩn IMRaD), humanizer (loại bỏ dấu vết văn AI — skills/humanizer) | Viết bài nghiên cứu/tiểu luận đúng cấu trúc IMRaD, văn phong học thuật mạch lạc và diễn giải đúng dữ liệu. |
 | **L2** | `citation_auditor` | Quốc Bảo | Citation Check | `gemini-4-hydrogen` (`medium`) | Word (Chuẩn APA/IEEE/MLA/Chicago), Excel (Bảng kiểm tra DOI/nguồn) | Chuẩn hóa trích dẫn (APA/IEEE/MLA/Chicago), kiểm tra nguồn/DOI thật (không bịa tài liệu) và rà soát liêm chính học thuật. |
 | **L2** | `slide_formatter` | Thúy An | Format & Slide | `gemini-4-hydrogen` (`low`) | PPT (Slide bảo vệ chuyên nghiệp), Word (Dàn trang/PDF), ui-ux-pro-max (bảng màu, typography) | Định dạng Word/LaTeX/PDF, mục lục, bảng biểu và chuẩn bị slide thuyết trình/bảo vệ đề tài. |
 

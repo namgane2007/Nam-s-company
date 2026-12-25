@@ -18,6 +18,9 @@ Phục vụ học tập: **nghiên cứu khoa học, viết tiểu luận, tổn
 1. `academic_lead`: Xác định đề tài, phạm vi, câu hỏi nghiên cứu và lập dàn ý (IMRaD hoặc cấu trúc tiểu luận).
 2. `lit_reviewer`: Thu thập nguồn học thuật uy tín (ưu tiên DOI, tạp chí phản biện) và tóm tắt khoảng trống nghiên cứu.
 3. `methodology_analyst`: Đề xuất phương pháp nghiên cứu, tiêu chí chọn mẫu, kiểm chứng số liệu & tạo bảng/biểu đồ.
-4. `academic_writer`: Viết từng phần mạch lạc, gắn đúng citation cho từng nhận định.
+4. `academic_writer`: Viết từng phần mạch lạc, gắn đúng citation cho từng nhận định, sau đó rà bằng **`humanizer`** (`skills/humanizer/SKILL.md`) để loại bỏ dấu vết văn AI và giữ giọng văn tự nhiên.
 5. `citation_auditor`: Kiểm tra chéo 100% tài liệu tham khảo (không bịa nguồn), chuẩn hóa APA/IEEE/MLA, rà lỗi paraphrase.
 6. `slide_formatter`: Hoàn thiện bản Word/PDF/LaTeX và tóm tắt thành slide thuyết trình dễ hiểu.
+
+## Skill bổ trợ riêng của phòng
+- **`blader/humanizer`** (`skills/humanizer/` — https://github.com/blader/humanizer): Loại bỏ các dấu hiệu văn bản do AI tạo ra trước khi `academic_lead` duyệt bản cuối.

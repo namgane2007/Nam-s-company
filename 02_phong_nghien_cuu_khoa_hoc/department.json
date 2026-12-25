@@ -15,7 +15,8 @@
       "skills": [
         "Word (Duyệt đề cương IMRaD)",
         "PPT (Định hướng bảo vệ đề tài)",
-        "superpowers (brainstorming, writing-plans)"
+        "superpowers (brainstorming, writing-plans)",
+        "humanizer (duyệt giọng văn tự nhiên, bỏ dấu vết AI)"
       ],
       "note": "Định hướng đề tài, câu hỏi nghiên cứu (RQ), đề cương bài báo/tiểu luận và duyệt chất lượng học thuật cuối."
     },
@@ -60,7 +61,8 @@
       "model": "gemini-helium",
       "thinking_level": "medium",
       "skills": [
-        "Word (Styles, mục lục tự động, tiểu luận chuẩn IMRaD)"
+        "Word (Styles, mục lục tự động, tiểu luận chuẩn IMRaD)",
+        "humanizer (loại bỏ dấu vết văn AI — skills/humanizer)"
       ],
       "note": "Viết bài nghiên cứu/tiểu luận đúng cấu trúc IMRaD, văn phong học thuật mạch lạc và diễn giải đúng dữ liệu."
     },
