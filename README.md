@@ -3,7 +3,7 @@
 Cấu trúc **đa dự án tách biệt hoàn toàn** theo **nhánh Git (branch)** trong repo `namgane2007/Nam-s-company`.
 Mỗi nhánh chuyên ngành chỉ nạp văn phòng Chủ tịch + đúng phòng đó để **luôn gọn dưới 20.000 ký tự**, tối ưu token và tách bạch dữ liệu.
 
-## 6 thư mục dự án con (nhánh `main` là hub điều phối)
+## 7 thư mục dự án con (nhánh `main` là hub điều phối — 49 vị trí)
 
 | Thư mục | Nhánh Git chuyên ngành | Vai trò |
 | :--- | :--- | :--- |
@@ -13,6 +13,7 @@ Mỗi nhánh chuyên ngành chỉ nạp văn phòng Chủ tịch + đúng phòng
 | `03_phong_ngoai_hoi_exness/` | `ngoai-hoi-exness` | Ngoại hối, Buy/Sell, rủi ro, công cụ Exness (9 nhân sự, 2 Manager + `trading-skills`) |
 | `04_phong_video_ai/` | `video-ai` | Video AI YouTube & TikTok (8 nhân sự, 2 Manager + `GPT-code-video-skills`, `remotion-skills`, `youtube-skills`) |
 | `05_phong_tinh_bao_toan_cau/` | `tinh-bao-toan-cau` | Tình báo toàn cầu: chính trị, tiền tệ, mạng xã hội & kiểm chứng tin (8 nhân sự, 2 Manager + `osint-skills`, `investigate-and-fact-check`) |
+| `06_phong_marketing/` | `marketing` | Marketing, SEO/AI-SEO, pricing, A/B testing, đăng bài & phát triển sản phẩm (8 nhân sự, 2 Manager + `marketingskills`, `seo-audit-skill`) |
 
 ## Cách làm việc đúng chuyên ngành & phối hợp giữa các nhánh
 
@@ -23,6 +24,7 @@ git checkout nghien-cuu-khoa-hoc
 git checkout ngoai-hoi-exness
 git checkout video-ai
 git checkout tinh-bao-toan-cau
+git checkout marketing
 
 # Quay lại hub tổng để Babi tổng hợp / phối hợp nhiều phòng:
 git checkout main

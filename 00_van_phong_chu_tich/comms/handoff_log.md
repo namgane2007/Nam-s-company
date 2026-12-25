@@ -4,6 +4,12 @@ Ghi bản tin mới nhất lên đầu. Giữ ngắn gọn theo mẫu trong `pro
 
 ---
 
+`[2026-12-25 18:22] [MỨC: NORMAL] 00_van_phong_chu_tich -> ALL`
+- **Tóm tắt:** Thành lập **`06_phong_marketing`** (8 nhân sự, 2 Manager `L3`) với `marketingskills` & `seo-audit-skill`. Tổng công ty: **49 vị trí**, **7 nhánh Git**, **17 bộ skill cục bộ**.
+- **Đính kèm:** `06_phong_marketing/department.json`, `06_phong_marketing/marketing_sop.md`
+- **Yêu cầu:** Phối hợp `06` với `04` (Video AI) & `01` (SaaS) khi ra mắt sản phẩm hoặc đăng bài tăng trưởng.
+- **Trạng thái:** DONE
+
 `[2026-12-25 11:44] [MỨC: NORMAL] 00_van_phong_chu_tich -> ALL`
 - **Tóm tắt:** Bổ sung đúng 2 vị trí còn thiếu: **Bảo Ngọc** (`ops_auditor · L4 · neon · medium` — giám sát token/bảo mật/QA toàn công ty) và **Minh Quân** (`qa_security · L3 · helium · high` — kiểm thử & bảo mật phòng `01`). Tổng bộ máy: **41 vị trí**.
 - **Đính kèm:** `00_van_phong_chu_tich/department.json`, `01_phong_saas_ky_thuat/department.json`

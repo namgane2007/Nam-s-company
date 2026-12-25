@@ -7,7 +7,8 @@ Mọi phòng ban có **kênh giao tiếp chung** qua thư mục `00_van_phong_ch
 - **Tình Báo Toàn Cầu (`05`) → Ngoại Hối & Exness (`03`):** Chuyển cảnh báo tin nóng **hạng A/B** ảnh hưởng `XAU/USD`, `DXY`, `BTC`, dầu mỏ, lãi suất.
 - **Tình Báo Toàn Cầu (`05`) → Video AI (`04`):** Chuyển chủ đề nóng **đã kiểm chứng** để làm video YouTube/TikTok xu hướng.
 - **Nghiên Cứu Khoa Học (`02`) → Video AI (`04`):** Chuyển kiến thức/nghiên cứu chuẩn học thuật thành kịch bản video giải thích (explainer).
-- **SaaS & Kỹ Thuật (`01`) → Tất cả phòng (`02`–`05`):** Hỗ trợ tool, script Python, tự động hóa, kiểm tra bảo mật & giao diện.
+- **SaaS & Kỹ Thuật (`01`) → Tất cả phòng (`02`–`06`):** Hỗ trợ tool, script Python, tự động hóa, kiểm tra bảo mật & giao diện.
+- **Marketing (`06`) ↔ Video AI (`04`) & SaaS (`01`):** Phối hợp đóng gói sản phẩm, thông điệp bán hàng, SEO/AI-SEO, A/B testing và lịch đăng đa kênh.
 - **Mọi phòng → Babi (`00`):** Bắt buộc **CC tóm tắt ngắn** với mọi tin mức `HIGH` / `URGENT` hoặc việc cần sếp duyệt.
 
 ## 2. Mẫu bàn giao ngắn gọn (ghi vào `handoff_log.md`)

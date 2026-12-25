@@ -48,6 +48,14 @@
       "branch": "tinh-bao-toan-cau",
       "conversation_id": "e6530ce9-4770-49fd-a677-706ba8660869",
       "tags": ["tinh-bao-toan-cau"]
+    },
+    {
+      "id": "06_phong_marketing",
+      "name": "Văn Phòng Marketing & Phát Triển Sản Phẩm",
+      "head_id": "mkt_lead",
+      "branch": "marketing",
+      "conversation_id": "a631b3b9-0236-40c0-8820-3973db19b1c8",
+      "tags": ["marketing"]
     }
   ]
 }
