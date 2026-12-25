@@ -1,0 +1,11 @@
+# Nhật Ký Bàn Giao Liên Phòng Ban (Handoff Log)
+
+Ghi bản tin mới nhất lên đầu. Giữ ngắn gọn theo mẫu trong `protocol.md`.
+
+---
+
+`[2026-12-25 11:10] [MỨC: NORMAL] 00_van_phong_chu_tich -> ALL`
+- **Tóm tắt:** Kích hoạt kênh giao tiếp liên phòng ban (6 đơn vị, 31 vị trí) kèm danh bạ `registry.json`.
+- **Đính kèm:** `00_van_phong_chu_tich/comms/protocol.md`, `00_van_phong_chu_tich/comms/registry.json`
+- **Yêu cầu:** Mọi bàn giao liên phòng ghi vào log này và CC Babi với việc mức `HIGH`/`URGENT`.
+- **Trạng thái:** DONE

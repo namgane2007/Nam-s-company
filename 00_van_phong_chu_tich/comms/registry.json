@@ -1,0 +1,53 @@
+{
+  "hub_conversation_id": "b59ed81d-77cf-484c-a300-835088d9ba26",
+  "departments": [
+    {
+      "id": "00_van_phong_chu_tich",
+      "name": "Văn Phòng Chủ Tịch (Babi & CEO)",
+      "head_id": "babi",
+      "branch": "main",
+      "conversation_id": "b59ed81d-77cf-484c-a300-835088d9ba26",
+      "tags": ["hub", "babi"]
+    },
+    {
+      "id": "01_phong_saas_ky_thuat",
+      "name": "Phòng SaaS & Kỹ Thuật",
+      "head_id": "developer",
+      "branch": "saas-ky-thuat",
+      "conversation_id": "7eaace9d-4eb2-4bb6-8f23-463a7c9d7632",
+      "tags": ["saas-ky-thuat"]
+    },
+    {
+      "id": "02_phong_nghien_cuu_khoa_hoc",
+      "name": "Phòng Nghiên Cứu Khoa Học",
+      "head_id": "academic_lead",
+      "branch": "nghien-cuu-khoa-hoc",
+      "conversation_id": "45a31229-c887-4f5b-81a4-31217b298754",
+      "tags": ["nghien-cuu-khoa-hoc"]
+    },
+    {
+      "id": "03_phong_ngoai_hoi_exness",
+      "name": "Phòng Ngoại Hối & Exness",
+      "head_id": "forex_lead",
+      "branch": "ngoai-hoi-exness",
+      "conversation_id": "29356db0-df88-4d02-96ce-d8b72e61e623",
+      "tags": ["ngoai-hoi-exness"]
+    },
+    {
+      "id": "04_phong_video_ai",
+      "name": "Phòng Văn Phòng Video AI",
+      "head_id": "video_lead",
+      "branch": "video-ai",
+      "conversation_id": "7c756de8-a344-4010-8891-1db3c8a56cf3",
+      "tags": ["video-ai"]
+    },
+    {
+      "id": "05_phong_tinh_bao_toan_cau",
+      "name": "Phòng Tình Báo Toàn Cầu & Kiểm Chứng",
+      "head_id": "intel_lead",
+      "branch": "tinh-bao-toan-cau",
+      "conversation_id": "e6530ce9-4770-49fd-a677-706ba8660869",
+      "tags": ["tinh-bao-toan-cau"]
+    }
+  ]
+}

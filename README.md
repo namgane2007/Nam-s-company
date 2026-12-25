@@ -29,4 +29,5 @@ git checkout main
 ```
 
 - Khi hoàn thành việc ở 1 nhánh, ghi tóm tắt kết quả vào `00_van_phong_chu_tich/memory.md` (nếu có bài học mới) và báo cáo qua **Thư ký Babi**.
+- **Giao tiếp liên phòng:** Mọi nhánh dùng chung kênh `00_van_phong_chu_tich/comms/` (`protocol.md`, `registry.json`, `handoff_log.md`).
 - Kho skill tải cục bộ nằm tại `skills/` (đã đưa vào `.gitignore` để không làm nặng repo).
