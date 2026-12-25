@@ -1,0 +1,19 @@
+{
+  "voices_dir": "C:\\Project\\voices_ai",
+  "samples_dir": "C:\\Project\\voices_ai\\samples",
+  "sfx_dir": "C:\\Project\\voices_ai\\sfx",
+  "provider": "edge-tts (free Microsoft Neural Vietnamese, no API key)",
+  "linked_roles": ["video_director", "video_editor", "production_mgr"],
+  "character_presets": {
+    "C01_Bo": { "voice": "vi-VN-NamMinhNeural", "rate": "+10%", "sample": "samples/bo_vi_nam_tram.mp3", "tone": "Trầm ấm, thư thả, chốt câu" },
+    "C02_Bap": { "voice": "vi-VN-HoaiMyNeural", "rate": "+15%", "sample": "samples/bap_vi_nu_sang.mp3", "tone": "Sáng, gần gũi, dẫn chuyện" },
+    "C03_TiDo": { "voice": "vi-VN-NamMinhNeural", "rate": "+20%", "sample": "samples/tido_vi_nam_nhanh.mp3", "tone": "Nhanh, vui, phản ứng mạnh" },
+    "C04_BinKinh": { "voice": "vi-VN-NamMinhNeural", "rate": "+13%", "sample": "samples/binkinh_vi_nam_ro.mp3", "tone": "Rõ ràng, điềm đạm, giải thích" },
+    "Narrator": { "voice": "vi-VN-HoaiMyNeural", "rate": "+12%", "sample": "samples/narrator_vi_nu_ke_chuyen.mp3", "tone": "Kể chuyện mượt, đều nhịp" }
+  },
+  "sfx": {
+    "pop": "sfx/pop.mp3",
+    "ding": "sfx/ding.mp3",
+    "whoosh": "sfx/whoosh.mp3"
+  }
+}
