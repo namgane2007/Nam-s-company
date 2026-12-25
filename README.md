@@ -1,7 +1,7 @@
 # Công ty AI Agent của Nam
 
 Cấu trúc **đa dự án tách biệt hoàn toàn** theo **nhánh Git (branch)** trong repo `namgane2007/Nam-s-company`.
-Đã **loại bỏ thư mục `company/`** và giữ mỗi nhánh **< 20.000 ký tự** để tối ưu token & giới hạn tùy chỉnh.
+Mỗi nhánh chuyên ngành chỉ nạp văn phòng Chủ tịch + đúng phòng đó để **luôn gọn dưới 20.000 ký tự**, tối ưu token và tách bạch dữ liệu.
 
 ## 5 thư mục dự án con (nhánh `main` là hub điều phối)
 
