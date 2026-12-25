@@ -1,7 +1,7 @@
 {
   "department_id": "04_phong_video_ai",
   "department_name": "Phòng Văn Phòng Video AI",
-  "description": "Sản xuất video AI kiếm tiền trên YouTube & TikTok, tận dụng kho skill GPT-code-video-skills.",
+  "description": "Sản xuất video AI hoạt hình nhân vật (C01–C04+) có cử động animation, bối cảnh, ngữ điệu & phụ đề động; xuất bản YouTube/Shorts, TikTok & Facebook Reels và phối hợp Phòng 06 (Marketing) để bật kiếm tiền.",
   "members": [
     {
       "id": "video_lead",
@@ -19,7 +19,7 @@
         "superpowers (writing-skills, review)",
         "youtube-skills (chiến lược CTR & retention)"
       ],
-      "note": "Điều phối sản xuất video kiếm tiền YouTube & TikTok theo 3 chế độ trong SKILL.md (chọn skill, reverse-engineer video mẫu, đạo diễn animation bằng code)."
+      "note": "Điều phối sản xuất video AI trên YouTube, YouTube Shorts, TikTok & Facebook Reels; phối hợp trực tiếp với Phòng 06 (mkt_lead) để tối ưu doanh thu."
     },
     {
       "id": "production_mgr",
@@ -95,9 +95,10 @@
         "Word (Kịch bản quay/dựng)",
         "ui-ux-pro-max (design system)",
         "ponytail (code gọn)",
-        "remotion-skills (code video React, animation, captions)"
+        "remotion-skills (code video React, animation, captions)",
+        "Character Bible (C01–C04+, animation, voice, scene)"
       ],
-      "note": "Đạo diễn kịch bản & dựng video bằng code/AI (references/03-explainers, 06-code-renderers, 07-stories-and-animation, 09-ai-generation)."
+      "note": "Đạo diễn kịch bản phân vai nhân vật C01–C04+ (character_bible.md), cử động animation, hoạt ảnh, bối cảnh & ngữ điệu giọng nói từng nhân vật."
     },
     {
       "id": "video_editor",
@@ -110,9 +111,10 @@
       "thinking_level": "medium",
       "skills": [
         "ui-ux-pro-max (UX & tương phản)",
-        "remotion-skills (render 16:9 & 9:16, phụ đề tự động)"
+        "remotion-skills (render 16:9 & 9:16, phụ đề tự động)",
+        "Facebook Reels & YouTube Shorts (9:16, phụ đề động)"
       ],
-      "note": "Cắt dựng YouTube dài & TikTok/Shorts dọc, phụ đề & nhạc nền (references/04-editing, 05-shorts-and-social, 08-audio-and-soundtrack)."
+      "note": "Cắt dựng & xuất 4 định dạng: YouTube dài (16:9), YouTube Shorts (9:16), TikTok (9:16), Facebook Reels (9:16) kèm phụ đề động & nhạc sạch bản quyền."
     },
     {
       "id": "video_growth",
@@ -125,9 +127,10 @@
       "thinking_level": "low",
       "skills": [
         "Excel (Lịch đăng & doanh thu affiliate/ads)",
-        "youtube-skills (tiêu đề CTR cao, hook 3s, metadata Shorts)"
+        "youtube-skills (tiêu đề CTR cao, hook 3s, metadata Shorts)",
+        "Checklist bật kiếm tiền (YT YPP, TikTok, FB Reels)"
       ],
-      "note": "Tối ưu hook 3s, tiêu đề SEO, lịch đăng tự động & dòng lợi nhuận YouTube/TikTok (references/02-promo-and-demos, 10-workflow-automation)."
+      "note": "Quản lý lịch đăng 3 kênh riêng (YouTube/Shorts, TikTok, Facebook Reels), checklist bật kiếm tiền & phối hợp SEO/A-B test với Phòng 06."
     }
   ]
 }

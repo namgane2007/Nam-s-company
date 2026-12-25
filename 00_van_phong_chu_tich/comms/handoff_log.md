@@ -4,6 +4,12 @@ Ghi bản tin mới nhất lên đầu. Giữ ngắn gọn theo mẫu trong `pro
 
 ---
 
+`[2026-12-25 20:30] [MỨC: NORMAL] 04_phong_video_ai <-> 06_phong_marketing`
+- **Tóm tắt:** Nhận 4 nhân vật gốc (`C01`–`C04`), chuẩn hóa animation/bối cảnh/ngữ điệu/phụ đề và mở rộng xuất bản sang **YouTube Shorts, TikTok & Facebook Reels** kèm checklist bật kiếm tiền.
+- **Đính kèm:** `04_phong_video_ai/characters/character_bible.md`, `04_phong_video_ai/video_skills_ref.md`
+- **Yêu cầu:** `06` phối hợp hook/copy/SEO/A-B test; `04` đảm bảo hoạt ảnh nhân vật sống động & sạch bản quyền.
+- **Trạng thái:** DONE
+
 `[2026-12-25 18:22] [MỨC: NORMAL] 00_van_phong_chu_tich -> ALL`
 - **Tóm tắt:** Thành lập **`06_phong_marketing`** (8 nhân sự, 2 Manager `L3`) với `marketingskills` & `seo-audit-skill`. Tổng công ty: **49 vị trí**, **7 nhánh Git**, **17 bộ skill cục bộ**.
 - **Đính kèm:** `06_phong_marketing/department.json`, `06_phong_marketing/marketing_sop.md`
