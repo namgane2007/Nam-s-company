@@ -56,6 +56,22 @@
         "ui-ux-pro-max (UX copy & layout)"
       ],
       "note": "Viết thông điệp định vị, bảng giá và nội dung giới thiệu SaaS."
+    },
+    {
+      "id": "qa_security",
+      "name": "Minh Quân",
+      "role": "QA & Security",
+      "department": "1. Khối SaaS & Kỹ Thuật",
+      "level": "L3",
+      "reports_to": "developer",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "trailofbits/skills (security audit, static analysis)",
+        "superpowers (TDD, systematic-debugging)",
+        "addyosmani/agent-skills (verify & review gates)"
+      ],
+      "note": "Kiểm thử độc lập, rà soát lỗ hổng bảo mật và chặn lỗi trước khi phát hành sản phẩm."
     }
   ]
 }

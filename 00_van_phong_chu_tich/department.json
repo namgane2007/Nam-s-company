@@ -51,6 +51,22 @@
         "ponytail (YAGNI)"
       ],
       "note": "Điều hành toàn bộ 4 khối chuyên môn theo chỉ đạo Babi truyền đạt và báo cáo lại cho Babi."
+    },
+    {
+      "id": "ops_auditor",
+      "name": "Bảo Ngọc",
+      "role": "Ops & Cost QA",
+      "department": "Ban Điều Hành",
+      "level": "L4",
+      "reports_to": "ceo",
+      "model": "gemini-4-neon",
+      "thinking_level": "medium",
+      "skills": [
+        "Excel (theo dõi chi phí token & KPI 5 phòng)",
+        "addyosmani/agent-skills (quality gates)",
+        "trailofbits/skills (kiểm tra bảo mật .env / secret)"
+      ],
+      "note": "Giám sát ngân sách token, bảo mật (cấm lưu mật khẩu/key trong code) và chất lượng bàn giao toàn công ty."
     }
   ]
 }
