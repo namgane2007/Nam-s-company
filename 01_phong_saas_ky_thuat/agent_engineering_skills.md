@@ -1,6 +1,6 @@
 # Cẩm Nang 5 Bộ Skill Kỹ Thuật & Quy Trình AI Agent
 
-Tổng hợp và áp dụng trực tiếp vào **Công ty AI Agent của Nam (CreatorPilot AI)** từ 5 kho mã nguồn mở trên GitHub.
+Tổng hợp và áp dụng trực tiếp vào **Công ty AI Agent của Nam** từ 5 kho mã nguồn mở trên GitHub.
 
 ---
 

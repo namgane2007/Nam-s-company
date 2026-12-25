@@ -1,0 +1,112 @@
+{
+  "department_id": "03_phong_ngoai_hoi_exness",
+  "department_name": "Phòng Ngoại Hối & Exness",
+  "description": "Phân tích thị trường ngoại hối, kiểm soát lệnh Buy/Sell, quản trị rủi ro và công cụ trong app Exness (tài khoản chờ bổ sung sau).",
+  "members": [
+    {
+      "id": "forex_lead",
+      "name": "Hoàng Nam",
+      "role": "Forex Head",
+      "department": "3. Khối Ngoại Hối & Exness",
+      "level": "L4",
+      "reports_to": "ceo",
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "skills": [
+        "Excel (Tổng hợp PnL tuần)",
+        "PPT (Báo cáo chiến lược thị trường)",
+        "superpowers (systematic-debugging, review)"
+      ],
+      "note": "Điều phối chung bộ phận phân tích thị trường ngoại hối, duyệt tín hiệu trước khi thực thi."
+    },
+    {
+      "id": "buy_controller",
+      "name": "Quang Huy",
+      "role": "Buy Ctrl",
+      "department": "3. Khối Ngoại Hối & Exness",
+      "level": "L3",
+      "reports_to": "forex_lead",
+      "model": "gemini-helium",
+      "thinking_level": "medium",
+      "skills": [
+        "Excel (Nhật ký lệnh Buy, R:R, SL/TP)"
+      ],
+      "note": "Kiểm soát điều kiện mở/đóng lệnh MUA (Buy), SL/TP và khối lượng lot trên Exness."
+    },
+    {
+      "id": "sell_controller",
+      "name": "Thảo Vy",
+      "role": "Sell Ctrl",
+      "department": "3. Khối Ngoại Hối & Exness",
+      "level": "L3",
+      "reports_to": "forex_lead",
+      "model": "gemini-helium",
+      "thinking_level": "medium",
+      "skills": [
+        "Excel (Nhật ký lệnh Sell, R:R, SL/TP)"
+      ],
+      "note": "Kiểm soát điều kiện mở/đóng lệnh BÁN (Sell), SL/TP và khối lượng lot trên Exness."
+    },
+    {
+      "id": "forex_risk",
+      "name": "Đức Mạnh",
+      "role": "Risk Guard",
+      "department": "3. Khối Ngoại Hối & Exness",
+      "level": "L3",
+      "reports_to": "forex_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "Excel (Quản trị vốn, tính lot, Drawdown Dashboard)",
+        "Word (Quy tắc quản lý rủi ro)",
+        "addyosmani/agent-skills (quality gates)"
+      ],
+      "note": "Kiểm tra drawdown, margin, đòn bẩy và chặn lệnh nếu vượt ngưỡng rủi ro cho phép."
+    },
+    {
+      "id": "exness_tech",
+      "name": "Khánh Linh",
+      "role": "Chart Tools",
+      "department": "3. Khối Ngoại Hối & Exness",
+      "level": "L2",
+      "reports_to": "forex_lead",
+      "model": "gemini-4-hydrogen",
+      "thinking_level": "medium",
+      "skills": [
+        "Excel (Theo dõi tín hiệu MA/RSI/MACD)",
+        "PPT (Báo cáo biểu đồ đa khung)"
+      ],
+      "note": "Theo dõi chỉ báo kỹ thuật trong app Exness (MA, RSI, MACD, Bollinger Bands, hỗ trợ/kháng cự)."
+    },
+    {
+      "id": "exness_news",
+      "name": "Ngọc Anh",
+      "role": "Macro News",
+      "department": "3. Khối Ngoại Hối & Exness",
+      "level": "L2",
+      "reports_to": "forex_lead",
+      "model": "gemini-4-hydrogen",
+      "thinking_level": "low",
+      "skills": [
+        "Excel (Lịch kinh tế tuần)",
+        "Word (Tóm tắt tin vĩ mô)"
+      ],
+      "note": "Theo dõi lịch kinh tế và tin đỏ (CPI, NFP, lãi suất) ảnh hưởng các cặp tiền trên Exness."
+    },
+    {
+      "id": "exness_account",
+      "name": "Exness Sync",
+      "role": "Account Slot",
+      "department": "3. Khối Ngoại Hối & Exness",
+      "level": "L1",
+      "reports_to": "forex_lead",
+      "model": "gemini-4-hydrogen",
+      "thinking_level": "low",
+      "status": "pending_user_config",
+      "skills": [
+        "Excel (Xuất sao kê lịch sử giao dịch)"
+      ],
+      "note": "Chỗ chờ kết nối tài khoản Exness (bổ sung sau; không lưu mật khẩu trong code)."
+    }
+  ]
+}

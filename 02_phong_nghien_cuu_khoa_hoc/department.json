@@ -1,0 +1,99 @@
+{
+  "department_id": "02_phong_nghien_cuu_khoa_hoc",
+  "department_name": "Phòng Nghiên Cứu Khoa Học",
+  "description": "Làm tiểu luận, bài báo nghiên cứu (IMRaD), tìm tài liệu, kiểm tra trích dẫn và slide bảo vệ đề tài.",
+  "members": [
+    {
+      "id": "academic_lead",
+      "name": "Thanh Tùng",
+      "role": "Academic Head",
+      "department": "2. Khối Nghiên Cứu Khoa Học",
+      "level": "L4",
+      "reports_to": "ceo",
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "skills": [
+        "Word (Duyệt đề cương IMRaD)",
+        "PPT (Định hướng bảo vệ đề tài)",
+        "superpowers (brainstorming, writing-plans)"
+      ],
+      "note": "Định hướng đề tài, câu hỏi nghiên cứu (RQ), đề cương bài báo/tiểu luận và duyệt chất lượng học thuật cuối."
+    },
+    {
+      "id": "lit_reviewer",
+      "name": "Lan Anh",
+      "role": "Lit Review",
+      "department": "2. Khối Nghiên Cứu Khoa Học",
+      "level": "L3",
+      "reports_to": "academic_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "Excel (Ma trận tổng quan tài liệu)",
+        "Word (Tổng hợp research gap)",
+        "graphify (knowledge graph PDF/tài liệu)"
+      ],
+      "note": "Tìm và tổng hợp tài liệu khoa học (arXiv, PubMed, Europe PMC, OpenAlex), xác định khoảng trống nghiên cứu (research gap)."
+    },
+    {
+      "id": "methodology_analyst",
+      "name": "Đình Phong",
+      "role": "Method & Data",
+      "department": "2. Khối Nghiên Cứu Khoa Học",
+      "level": "L3",
+      "reports_to": "academic_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "Excel (PivotTable, thống kê, biểu đồ)",
+        "Word (Mô tả phương pháp)"
+      ],
+      "note": "Thiết kế phương pháp nghiên cứu (định tính/định lượng), xử lý bảng số liệu, thống kê và biểu đồ."
+    },
+    {
+      "id": "academic_writer",
+      "name": "Hà My",
+      "role": "Essay Writer",
+      "department": "2. Khối Nghiên Cứu Khoa Học",
+      "level": "L3",
+      "reports_to": "academic_lead",
+      "model": "gemini-helium",
+      "thinking_level": "medium",
+      "skills": [
+        "Word (Styles, mục lục tự động, tiểu luận chuẩn IMRaD)"
+      ],
+      "note": "Viết bài nghiên cứu/tiểu luận đúng cấu trúc IMRaD, văn phong học thuật mạch lạc và diễn giải đúng dữ liệu."
+    },
+    {
+      "id": "citation_auditor",
+      "name": "Quốc Bảo",
+      "role": "Citation Check",
+      "department": "2. Khối Nghiên Cứu Khoa Học",
+      "level": "L2",
+      "reports_to": "academic_lead",
+      "model": "gemini-4-hydrogen",
+      "thinking_level": "medium",
+      "skills": [
+        "Word (Chuẩn APA/IEEE/MLA/Chicago)",
+        "Excel (Bảng kiểm tra DOI/nguồn)"
+      ],
+      "note": "Chuẩn hóa trích dẫn (APA/IEEE/MLA/Chicago), kiểm tra nguồn/DOI thật (không bịa tài liệu) và rà soát liêm chính học thuật."
+    },
+    {
+      "id": "slide_formatter",
+      "name": "Thúy An",
+      "role": "Format & Slide",
+      "department": "2. Khối Nghiên Cứu Khoa Học",
+      "level": "L2",
+      "reports_to": "academic_lead",
+      "model": "gemini-4-hydrogen",
+      "thinking_level": "low",
+      "skills": [
+        "PPT (Slide bảo vệ chuyên nghiệp)",
+        "Word (Dàn trang/PDF)",
+        "ui-ux-pro-max (bảng màu, typography)"
+      ],
+      "note": "Định dạng Word/LaTeX/PDF, mục lục, bảng biểu và chuẩn bị slide thuyết trình/bảo vệ đề tài."
+    }
+  ]
+}

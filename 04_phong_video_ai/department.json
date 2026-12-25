@@ -1,0 +1,99 @@
+{
+  "department_id": "04_phong_video_ai",
+  "department_name": "Phòng Văn Phòng Video AI",
+  "description": "Sản xuất video AI kiếm tiền trên YouTube & TikTok, tận dụng kho skill GPT-code-video-skills.",
+  "members": [
+    {
+      "id": "video_lead",
+      "name": "Anh Tuấn",
+      "role": "Video Head",
+      "department": "4. Khối Văn Phòng Video AI",
+      "level": "L4",
+      "reports_to": "ceo",
+      "model": "gemini-4-neon",
+      "thinking_level": "high",
+      "skill_source": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "skills": [
+        "PPT (Kế hoạch kênh)",
+        "Excel (Theo dõi ROI/KPI video)",
+        "superpowers (writing-skills, review)"
+      ],
+      "note": "Điều phối sản xuất video kiếm tiền YouTube & TikTok theo 3 chế độ trong SKILL.md (chọn skill, reverse-engineer video mẫu, đạo diễn animation bằng code)."
+    },
+    {
+      "id": "video_scout",
+      "name": "Minh Thư",
+      "role": "Skill Scout",
+      "department": "4. Khối Văn Phòng Video AI",
+      "level": "L3",
+      "reports_to": "video_lead",
+      "model": "gemini-helium",
+      "thinking_level": "medium",
+      "skills": [
+        "Excel (Bảng xếp hạng trend & RPM)",
+        "graphify (lọc & liên kết skill)"
+      ],
+      "note": "Săn trend YouTube/TikTok & tra cứu 662 skill an toàn (SAFE) bằng scripts/query_skills.py + resources/skills_catalog.json."
+    },
+    {
+      "id": "video_reverse",
+      "name": "Trung Kiên",
+      "role": "Video Probe",
+      "department": "4. Khối Văn Phòng Video AI",
+      "level": "L3",
+      "reports_to": "video_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "Word (Hồ sơ VIDEO.md 4 tầng)",
+        "PPT (Phân tích khung hình/shot)"
+      ],
+      "note": "Bóc tách video viral mẫu (cắt shot, keyframe, phản suy luận prompt, 4 tầng VIDEO.md) bằng scripts/reverse_video_probe.py."
+    },
+    {
+      "id": "video_director",
+      "name": "Phương Nhi",
+      "role": "AI Director",
+      "department": "4. Khối Văn Phòng Video AI",
+      "level": "L3",
+      "reports_to": "video_lead",
+      "model": "gemini-helium",
+      "thinking_level": "high",
+      "skills": [
+        "PPT (Storyboard)",
+        "Word (Kịch bản quay/dựng)",
+        "ui-ux-pro-max (design system)",
+        "ponytail (code gọn)"
+      ],
+      "note": "Đạo diễn kịch bản & dựng video bằng code/AI (references/03-explainers, 06-code-renderers, 07-stories-and-animation, 09-ai-generation)."
+    },
+    {
+      "id": "video_editor",
+      "name": "Hoàng Long",
+      "role": "Short Editor",
+      "department": "4. Khối Văn Phòng Video AI",
+      "level": "L2",
+      "reports_to": "video_lead",
+      "model": "gemini-4-hydrogen",
+      "thinking_level": "medium",
+      "skills": [
+        "ui-ux-pro-max (UX & tương phản)"
+      ],
+      "note": "Cắt dựng YouTube dài & TikTok/Shorts dọc, phụ đề & nhạc nền (references/04-editing, 05-shorts-and-social, 08-audio-and-soundtrack)."
+    },
+    {
+      "id": "video_growth",
+      "name": "Mai Chi",
+      "role": "Monetize Ops",
+      "department": "4. Khối Văn Phòng Video AI",
+      "level": "L2",
+      "reports_to": "video_lead",
+      "model": "gemini-4-hydrogen",
+      "thinking_level": "low",
+      "skills": [
+        "Excel (Lịch đăng & doanh thu affiliate/ads)"
+      ],
+      "note": "Tối ưu hook 3s, tiêu đề SEO, lịch đăng tự động & dòng lợi nhuận YouTube/TikTok (references/02-promo-and-demos, 10-workflow-automation)."
+    }
+  ]
+}
