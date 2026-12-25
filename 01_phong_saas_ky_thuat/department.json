@@ -20,7 +20,8 @@
         "graphify (AST knowledge graph)",
         "ui-ux-pro-max (MASTER.md)",
         "addyosmani/agent-skills (SDLC)",
-        "superpowers (TDD, debugging)"
+        "superpowers (TDD, debugging)",
+        "trailofbits/skills (security audit, static analysis)"
       ],
       "note": "Thiết kế kiến trúc SaaS MVP, API và dẫn dắt kỹ thuật."
     },

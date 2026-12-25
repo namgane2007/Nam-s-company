@@ -16,7 +16,8 @@
       "skills": [
         "PPT (Kế hoạch kênh)",
         "Excel (Theo dõi ROI/KPI video)",
-        "superpowers (writing-skills, review)"
+        "superpowers (writing-skills, review)",
+        "youtube-skills (chiến lược CTR & retention)"
       ],
       "note": "Điều phối sản xuất video kiếm tiền YouTube & TikTok theo 3 chế độ trong SKILL.md (chọn skill, reverse-engineer video mẫu, đạo diễn animation bằng code)."
     },
@@ -63,7 +64,8 @@
         "PPT (Storyboard)",
         "Word (Kịch bản quay/dựng)",
         "ui-ux-pro-max (design system)",
-        "ponytail (code gọn)"
+        "ponytail (code gọn)",
+        "remotion-skills (code video React, animation, captions)"
       ],
       "note": "Đạo diễn kịch bản & dựng video bằng code/AI (references/03-explainers, 06-code-renderers, 07-stories-and-animation, 09-ai-generation)."
     },
@@ -77,7 +79,8 @@
       "model": "gemini-4-hydrogen",
       "thinking_level": "medium",
       "skills": [
-        "ui-ux-pro-max (UX & tương phản)"
+        "ui-ux-pro-max (UX & tương phản)",
+        "remotion-skills (render 16:9 & 9:16, phụ đề tự động)"
       ],
       "note": "Cắt dựng YouTube dài & TikTok/Shorts dọc, phụ đề & nhạc nền (references/04-editing, 05-shorts-and-social, 08-audio-and-soundtrack)."
     },
@@ -91,7 +94,8 @@
       "model": "gemini-4-hydrogen",
       "thinking_level": "low",
       "skills": [
-        "Excel (Lịch đăng & doanh thu affiliate/ads)"
+        "Excel (Lịch đăng & doanh thu affiliate/ads)",
+        "youtube-skills (tiêu đề CTR cao, hook 3s, metadata Shorts)"
       ],
       "note": "Tối ưu hook 3s, tiêu đề SEO, lịch đăng tự động & dòng lợi nhuận YouTube/TikTok (references/02-promo-and-demos, 10-workflow-automation)."
     }

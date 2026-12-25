@@ -15,7 +15,8 @@
       "skills": [
         "Excel (Tổng hợp PnL tuần)",
         "PPT (Báo cáo chiến lược thị trường)",
-        "superpowers (systematic-debugging, review)"
+        "superpowers (systematic-debugging, review)",
+        "trading-skills (pre-trade thesis & post-trade review)"
       ],
       "note": "Điều phối chung bộ phận phân tích thị trường ngoại hối, duyệt tín hiệu trước khi thực thi."
     },
@@ -29,7 +30,8 @@
       "model": "gemini-helium",
       "thinking_level": "medium",
       "skills": [
-        "Excel (Nhật ký lệnh Buy, R:R, SL/TP)"
+        "Excel (Nhật ký lệnh Buy, R:R, SL/TP)",
+        "trading-skills (execution plan & invalidation level)"
       ],
       "note": "Kiểm soát điều kiện mở/đóng lệnh MUA (Buy), SL/TP và khối lượng lot trên Exness."
     },
@@ -43,7 +45,8 @@
       "model": "gemini-helium",
       "thinking_level": "medium",
       "skills": [
-        "Excel (Nhật ký lệnh Sell, R:R, SL/TP)"
+        "Excel (Nhật ký lệnh Sell, R:R, SL/TP)",
+        "trading-skills (execution plan & invalidation level)"
       ],
       "note": "Kiểm soát điều kiện mở/đóng lệnh BÁN (Sell), SL/TP và khối lượng lot trên Exness."
     },
@@ -59,7 +62,8 @@
       "skills": [
         "Excel (Quản trị vốn, tính lot, Drawdown Dashboard)",
         "Word (Quy tắc quản lý rủi ro)",
-        "addyosmani/agent-skills (quality gates)"
+        "addyosmani/agent-skills (quality gates)",
+        "trading-skills (position sizing, concentration & risk guardrails)"
       ],
       "note": "Kiểm tra drawdown, margin, đòn bẩy và chặn lệnh nếu vượt ngưỡng rủi ro cho phép."
     },
@@ -74,7 +78,8 @@
       "thinking_level": "medium",
       "skills": [
         "Excel (Theo dõi tín hiệu MA/RSI/MACD)",
-        "PPT (Báo cáo biểu đồ đa khung)"
+        "PPT (Báo cáo biểu đồ đa khung)",
+        "trading-skills (chuẩn gắn nhãn chỉ báo theo timeframe)"
       ],
       "note": "Theo dõi chỉ báo kỹ thuật trong app Exness (MA, RSI, MACD, Bollinger Bands, hỗ trợ/kháng cự)."
     },
@@ -89,7 +94,8 @@
       "thinking_level": "low",
       "skills": [
         "Excel (Lịch kinh tế tuần)",
-        "Word (Tóm tắt tin vĩ mô)"
+        "Word (Tóm tắt tin vĩ mô)",
+        "trading-skills (event-risk checklist trước tin đỏ)"
       ],
       "note": "Theo dõi lịch kinh tế và tin đỏ (CPI, NFP, lãi suất) ảnh hưởng các cặp tiền trên Exness."
     },

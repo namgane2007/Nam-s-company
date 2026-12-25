@@ -32,7 +32,8 @@
       "skills": [
         "Excel (Ma trận tổng quan tài liệu)",
         "Word (Tổng hợp research gap)",
-        "graphify (knowledge graph PDF/tài liệu)"
+        "graphify (knowledge graph PDF/tài liệu)",
+        "scientific-agent-skills (literature-review, PubMed/arXiv/Semantic Scholar)"
       ],
       "note": "Tìm và tổng hợp tài liệu khoa học (arXiv, PubMed, Europe PMC, OpenAlex), xác định khoảng trống nghiên cứu (research gap)."
     },
@@ -47,7 +48,8 @@
       "thinking_level": "high",
       "skills": [
         "Excel (PivotTable, thống kê, biểu đồ)",
-        "Word (Mô tả phương pháp)"
+        "Word (Mô tả phương pháp)",
+        "scientific-agent-skills (thống kê & thiết kế thí nghiệm)"
       ],
       "note": "Thiết kế phương pháp nghiên cứu (định tính/định lượng), xử lý bảng số liệu, thống kê và biểu đồ."
     },
@@ -77,7 +79,8 @@
       "thinking_level": "medium",
       "skills": [
         "Word (Chuẩn APA/IEEE/MLA/Chicago)",
-        "Excel (Bảng kiểm tra DOI/nguồn)"
+        "Excel (Bảng kiểm tra DOI/nguồn)",
+        "scientific-agent-skills (DOI & citation integrity audit)"
       ],
       "note": "Chuẩn hóa trích dẫn (APA/IEEE/MLA/Chicago), kiểm tra nguồn/DOI thật (không bịa tài liệu) và rà soát liêm chính học thuật."
     },
