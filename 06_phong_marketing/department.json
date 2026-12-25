@@ -15,7 +15,9 @@
       "skills": [
         "marketingskills (tổng thể chiến lược tăng trưởng)",
         "superpowers (brainstorming, writing-plans)",
-        "PPT (Kế hoạch ra mắt & GTM)"
+        "PPT (Kế hoạch ra mắt & GTM)",
+        "anthropic-skills/brand-guidelines (chuẩn nhận diện thương hiệu)",
+        "anthropic-skills/pptx"
       ],
       "note": "Hoạch định chiến lược GTM, duyệt nội dung/bảng giá/thử nghiệm trước khi phát hành và phối hợp với phòng 01 & 04."
     },
@@ -92,7 +94,8 @@
       "thinking_level": "low",
       "skills": [
         "Excel (lịch đăng bài đa kênh & checklist xuất bản)",
-        "Word (đóng gói tài liệu sản phẩm/thành phẩm)"
+        "Word (đóng gói tài liệu sản phẩm/thành phẩm)",
+        "anthropic-skills/xlsx (lịch đăng & tracking đa kênh)"
       ],
       "note": "Lên lịch đăng bài, kiểm tra checklist trước khi xuất bản và đóng gói thành phẩm bàn giao."
     },

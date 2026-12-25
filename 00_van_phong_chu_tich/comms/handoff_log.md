@@ -4,6 +4,12 @@ Ghi bản tin mới nhất lên đầu. Giữ ngắn gọn theo mẫu trong `pro
 
 ---
 
+`[2026-12-25 22:08] [MỨC: HIGH] 00_van_phong_chu_tich -> ALL`
+- **Tóm tắt:** Đại tu vận hành: thêm `quality_gates.md` (cấm làm đối phó), `sync_company.py` (tự kiểm tra 49 vị trí & đồng bộ 7 nhánh Git), dọn `186 MB` frame tạm, cài thư viện Office/PDF (`openpyxl`, `python-docx`, `python-pptx`, `pypdf`) và nối `anthropic-skills/*`.
+- **Đính kèm:** `00_van_phong_chu_tich/quality_gates.md`, `00_van_phong_chu_tich/sync_company.py`
+- **Yêu cầu:** Mọi phòng phải pass Pre-Ship Gate trước khi báo Babi → sếp.
+- **Trạng thái:** DONE
+
 `[2026-12-25 20:30] [MỨC: NORMAL] 04_phong_video_ai <-> 06_phong_marketing`
 - **Tóm tắt:** Nhận 4 nhân vật gốc (`C01`–`C04`), chuẩn hóa animation/bối cảnh/ngữ điệu/phụ đề và mở rộng xuất bản sang **YouTube Shorts, TikTok & Facebook Reels** kèm checklist bật kiếm tiền.
 - **Đính kèm:** `04_phong_video_ai/characters/character_bible.md`, `04_phong_video_ai/video_skills_ref.md`

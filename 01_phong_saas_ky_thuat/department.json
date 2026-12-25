@@ -21,7 +21,9 @@
         "ui-ux-pro-max (MASTER.md)",
         "addyosmani/agent-skills (SDLC)",
         "superpowers (TDD, debugging)",
-        "trailofbits/skills (security audit, static analysis)"
+        "trailofbits/skills (security audit, static analysis)",
+        "anthropic-skills/frontend-design (giao diện SaaS chuẩn)",
+        "anthropic-skills/mcp-builder (tích hợp MCP tool)"
       ],
       "note": "Thiết kế kiến trúc SaaS MVP, API và dẫn dắt kỹ thuật."
     },
@@ -53,7 +55,8 @@
       "skills": [
         "Word (Copywriting & SOP)",
         "PPT (Deck giới thiệu SaaS)",
-        "ui-ux-pro-max (UX copy & layout)"
+        "ui-ux-pro-max (UX copy & layout)",
+        "anthropic-skills/doc-coauthoring (viết tài liệu & SOP chuẩn)"
       ],
       "note": "Viết thông điệp định vị, bảng giá và nội dung giới thiệu SaaS."
     },

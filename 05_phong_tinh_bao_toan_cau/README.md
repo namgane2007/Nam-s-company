@@ -13,8 +13,8 @@ Thu thập thông tin thế giới (chính trị, tiền tệ, vĩ mô, sự ki�
 | **L3** | `macro_currency_scout` | Thùy Dương | Macro & FX News | `gemini-helium` (`high`) | `collection_mgr` | trading-skills (event-risk checklist), Excel (Bảng theo dõi lãi suất, CPI, DXY, vàng, BTC) | Theo dõi Fed/ECB/BOJ/SBV, lạm phát, lãi suất, USD, vàng, dầu mỏ, crypto & dòng vốn toàn cầu. |
 | **L3** | `social_osint` | Đức Anh | Social OSINT | `gemini-helium` (`medium`) | `collection_mgr` | osint-skills (archive-evidence, verify-image), graphify (liên kết nguồn & dòng lan truyền) | Quét tín hiệu sớm trên X/Twitter, Reddit, Telegram công khai, YouTube & diễn đàn; lưu bằng chứng gốc trước khi chuyển kiểm chứng. |
 | **L3** | `fact_checker` | Minh Khuê | Fact-Checker | `gemini-helium` (`high`) | `verification_mgr` | investigate-and-fact-check (claim-by-claim audit, giả thuyết thay thế), osint-skills (verify-image, attribute-claims), Excel (Sổ đăng ký bằng chứng & chấm điểm độ tin cậy) | Đối chiếu tối thiểu 2–3 nguồn độc lập uy tín (Reuters, AP, Bloomberg, trang chính thức). Chặn tin giả, deepfake, clickbait. |
-| **L2** | `intel_briefing` | Gia Hân | Briefing Ops | `gemini-4-hydrogen` (`low`) | `verification_mgr` | Word (Bản tin điều hành ngắn gọn), Excel (Nhật ký sự kiện theo mức tác động), PPT (Slide tóm tắt nhanh) | Tổng hợp bản tin phân loại tác động (Thấp/Trung bình/Cao/Khẩn cấp), gắn link nguồn gốc rõ ràng trước khi trình Babi. |
+| **L2** | `intel_briefing` | Gia Hân | Briefing Ops | `gemini-4-hydrogen` (`low`) | `verification_mgr` | Word (Bản tin điều hành ngắn gọn), Excel (Nhật ký sự kiện theo mức tác động), PPT (Slide tóm tắt nhanh), anthropic-skills/docx (bản tin Word), anthropic-skills/internal-comms (báo cáo súc tích) | Tổng hợp bản tin phân loại tác động (Thấp/Trung bình/Cao/Khẩn cấp), gắn link nguồn gốc rõ ràng trước khi trình Babi. |
 
-## Đầu ra riêng của phòng
+## Ghi chú vận hành
 
 Lưu toàn bộ file làm việc, báo cáo và sản phẩm của phòng này tại `05_phong_tinh_bao_toan_cau/output/` (tách biệt hoàn toàn khỏi các phòng khác).

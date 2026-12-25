@@ -28,7 +28,12 @@ git checkout marketing
 
 # Quay lại hub tổng để Babi tổng hợp / phối hợp nhiều phòng:
 git checkout main
+
+# Kiểm tra JSON, sinh lại README & đồng bộ cả 6 nhánh Git:
+python 00_van_phong_chu_tich/sync_company.py --branches
 ```
+
+- **Quy chuẩn chất lượng bắt buộc:** Xem `00_van_phong_chu_tich/quality_gates.md` (chống làm đối phó, kiểm tra thực tế trước khi bàn giao).
 
 - Khi hoàn thành việc ở 1 nhánh, ghi tóm tắt kết quả vào `00_van_phong_chu_tich/memory.md` (nếu có bài học mới) và báo cáo qua **Thư ký Babi**.
 - **Giao tiếp liên phòng:** Mọi nhánh dùng chung kênh `00_van_phong_chu_tich/comms/` (`protocol.md`, `registry.json`, `handoff_log.md`).

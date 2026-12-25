@@ -80,7 +80,8 @@
       "skills": [
         "Excel (PivotTable, thống kê, biểu đồ)",
         "Word (Mô tả phương pháp)",
-        "scientific-agent-skills (thống kê & thiết kế thí nghiệm)"
+        "scientific-agent-skills (thống kê & thiết kế thí nghiệm)",
+        "anthropic-skills/xlsx (bảng số liệu & công thức động)"
       ],
       "note": "Thiết kế phương pháp nghiên cứu (định tính/định lượng), xử lý bảng số liệu, thống kê và biểu đồ."
     },
@@ -95,7 +96,9 @@
       "thinking_level": "medium",
       "skills": [
         "Word (Styles, mục lục tự động, tiểu luận chuẩn IMRaD)",
-        "humanizer (loại bỏ dấu vết văn AI — skills/humanizer)"
+        "humanizer (loại bỏ dấu vết văn AI — skills/humanizer)",
+        "anthropic-skills/docx (xuất Word IMRaD chuẩn)",
+        "anthropic-skills/pdf"
       ],
       "note": "Viết bài nghiên cứu/tiểu luận đúng cấu trúc IMRaD, văn phong học thuật mạch lạc và diễn giải đúng dữ liệu."
     },
@@ -127,7 +130,9 @@
       "skills": [
         "PPT (Slide bảo vệ chuyên nghiệp)",
         "Word (Dàn trang/PDF)",
-        "ui-ux-pro-max (bảng màu, typography)"
+        "ui-ux-pro-max (bảng màu, typography)",
+        "anthropic-skills/pptx (xuất PowerPoint bảo vệ đề tài)",
+        "anthropic-skills/docx"
       ],
       "note": "Định dạng Word/LaTeX/PDF, mục lục, bảng biểu và chuẩn bị slide thuyết trình/bảo vệ đề tài."
     }

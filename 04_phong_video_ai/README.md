@@ -15,9 +15,6 @@ Sản xuất video AI hoạt hình nhân vật (C01–C04+) có cử động ani
 | **L2** | `video_editor` | Hoàng Long | Short Editor | `gemini-4-hydrogen` (`medium`) | `distribution_mgr` | ui-ux-pro-max (UX & tương phản), remotion-skills (render 16:9 & 9:16, phụ đề tự động), Facebook Reels & YouTube Shorts (9:16, phụ đề động), anthropic-skills/webapp-testing (test render Remotion/Three.js) | Cắt dựng & xuất 4 định dạng: YouTube dài (16:9), YouTube Shorts (9:16), TikTok (9:16), Facebook Reels (9:16) kèm phụ đề động & nhạc sạch bản quyền. |
 | **L2** | `video_growth` | Mai Chi | Monetize Ops | `gemini-4-hydrogen` (`low`) | `distribution_mgr` | Excel (Lịch đăng & doanh thu affiliate/ads), youtube-skills (tiêu đề CTR cao, hook 3s, metadata Shorts), Checklist bật kiếm tiền (YT YPP, TikTok, FB Reels) | Quản lý lịch đăng 3 kênh riêng (YouTube/Shorts, TikTok, Facebook Reels), checklist bật kiếm tiền & phối hợp SEO/A-B test với Phòng 06. |
 
-## Tài sản & Tài liệu riêng
+## Ghi chú vận hành
 
-- `characters/` — 4 nhân vật gốc (`Bơ`, `Bắp`, `Tí Đỏ`, `Bin Kính`) & `character_bible.md`
-- `blender/` — Bộ dựng cảnh 3D Blender & procedural textures
-- `video_skills_ref.md` — Quy trình sản xuất 3D/AI & toàn bộ skill cục bộ (`skills/`)
-- `output/` — Lưu toàn bộ video/kịch bản/báo cáo riêng của phòng
+Lưu toàn bộ file làm việc, báo cáo và sản phẩm của phòng này tại `04_phong_video_ai/output/` (tách biệt hoàn toàn khỏi các phòng khác).

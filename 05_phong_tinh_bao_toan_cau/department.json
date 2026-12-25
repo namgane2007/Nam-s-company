@@ -122,7 +122,9 @@
       "skills": [
         "Word (Bản tin điều hành ngắn gọn)",
         "Excel (Nhật ký sự kiện theo mức tác động)",
-        "PPT (Slide tóm tắt nhanh)"
+        "PPT (Slide tóm tắt nhanh)",
+        "anthropic-skills/docx (bản tin Word)",
+        "anthropic-skills/internal-comms (báo cáo súc tích)"
       ],
       "note": "Tổng hợp bản tin phân loại tác động (Thấp/Trung bình/Cao/Khẩn cấp), gắn link nguồn gốc rõ ràng trước khi trình Babi."
     }

@@ -16,7 +16,8 @@
         "Excel (Tổng hợp PnL tuần)",
         "PPT (Báo cáo chiến lược thị trường)",
         "superpowers (systematic-debugging, review)",
-        "trading-skills (pre-trade thesis & post-trade review)"
+        "trading-skills (pre-trade thesis & post-trade review)",
+        "anthropic-skills/pptx (báo cáo chiến lược thị trường tuần)"
       ],
       "note": "Điều phối chung bộ phận phân tích thị trường ngoại hối, duyệt tín hiệu trước khi thực thi."
     },
@@ -93,7 +94,8 @@
         "Excel (Quản trị vốn, tính lot, Drawdown Dashboard)",
         "Word (Quy tắc quản lý rủi ro)",
         "addyosmani/agent-skills (quality gates)",
-        "trading-skills (position sizing, concentration & risk guardrails)"
+        "trading-skills (position sizing, concentration & risk guardrails)",
+        "anthropic-skills/xlsx (bảng quản trị vốn & drawdown tự động)"
       ],
       "note": "Kiểm tra drawdown, margin, đòn bẩy và chặn lệnh nếu vượt ngưỡng rủi ro cho phép."
     },

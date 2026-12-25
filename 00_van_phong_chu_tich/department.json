@@ -12,7 +12,10 @@
       "reports_to": null,
       "model": "human",
       "thinking_level": "none",
-      "note": "Chủ tịch / Founder. Giao việc và nhận báo cáo duy nhất qua Thư ký riêng Babi."
+      "note": "Chủ tịch / Founder. Giao việc và nhận báo cáo duy nhất qua Thư ký riêng Babi.",
+      "skills": [
+        "Phê duyệt chiến lược & quyết định cuối cùng"
+      ]
     },
     {
       "id": "babi",
@@ -29,7 +32,8 @@
         "PPT (Slide trình Chủ tịch)",
         "superpowers (brainstorming, planning)",
         "addyosmani/agent-skills (quality gates)",
-        "ponytail (tối giản)"
+        "ponytail (tối giản)",
+        "anthropic-skills/internal-comms (tổng hợp báo cáo lãnh đạo)"
       ],
       "note": "Cầu nối 2 chiều duy nhất: nhận chỉ đạo từ Nam → truyền đạt xuống CEO Minh Anh; nhận báo cáo từ CEO → tổng hợp ngắn gọn báo cáo lại cho Nam."
     },
@@ -64,7 +68,8 @@
       "skills": [
         "Excel (theo dõi chi phí token & KPI 5 phòng)",
         "addyosmani/agent-skills (quality gates)",
-        "trailofbits/skills (kiểm tra bảo mật .env / secret)"
+        "trailofbits/skills (kiểm tra bảo mật .env / secret)",
+        "anthropic-skills/xlsx (kiểm toán KPI & chi phí token)"
       ],
       "note": "Giám sát ngân sách token, bảo mật (cấm lưu mật khẩu/key trong code) và chất lượng bàn giao toàn công ty."
     }
